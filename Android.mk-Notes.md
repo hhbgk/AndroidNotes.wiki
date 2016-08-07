@@ -9,4 +9,4 @@
 与PREBUILT_SHARED_LIBRARY相同，只不过这里是静态库。 参考 Prebuilt。
 
 ## references
-1.Android.mk文件语法规范（Android.mk File）
+1.Android.mk文件语法规范（Android.mk File）［http://blog.csdn.net/smfwuxiao/article/details/8530742］
