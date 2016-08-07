@@ -8,5 +8,5 @@
 ## PREBUILT_STATIC_LIBRARY
 与PREBUILT_SHARED_LIBRARY相同，只不过这里是静态库。 参考 Prebuilt。
 
-ref:
-1.http://blog.csdn.net/smfwuxiao/article/details/8530742
+## references
+1.Android.mk文件语法规范（Android.mk File）
